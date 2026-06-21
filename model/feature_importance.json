@@ -1,0 +1,66 @@
+[
+  {
+    "feature": "median_income",
+    "importance": 0.4963
+  },
+  {
+    "feature": "ocean_proximity_INLAND",
+    "importance": 0.1482
+  },
+  {
+    "feature": "population_per_household",
+    "importance": 0.1233
+  },
+  {
+    "feature": "longitude",
+    "importance": 0.0567
+  },
+  {
+    "feature": "latitude",
+    "importance": 0.0533
+  },
+  {
+    "feature": "housing_median_age",
+    "importance": 0.0423
+  },
+  {
+    "feature": "rooms_per_household",
+    "importance": 0.0218
+  },
+  {
+    "feature": "bedrooms_per_room",
+    "importance": 0.0182
+  },
+  {
+    "feature": "total_rooms",
+    "importance": 0.0094
+  },
+  {
+    "feature": "households",
+    "importance": 0.0093
+  },
+  {
+    "feature": "population",
+    "importance": 0.0088
+  },
+  {
+    "feature": "total_bedrooms",
+    "importance": 0.0088
+  },
+  {
+    "feature": "ocean_proximity_NEAR OCEAN",
+    "importance": 0.0019
+  },
+  {
+    "feature": "ocean_proximity_<1H OCEAN",
+    "importance": 0.001
+  },
+  {
+    "feature": "ocean_proximity_NEAR BAY",
+    "importance": 0.0006
+  },
+  {
+    "feature": "ocean_proximity_ISLAND",
+    "importance": 0.0
+  }
+]

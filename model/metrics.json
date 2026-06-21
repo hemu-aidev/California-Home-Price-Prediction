@@ -1,0 +1,11 @@
+{
+  "test_rmse": 48234.92,
+  "test_mae": 31995.68,
+  "test_r2": 0.8215,
+  "cv_rmse_mean": 50638.17,
+  "cv_rmse_std": 770.15,
+  "n_train": 16512,
+  "n_test": 4128,
+  "model": "RandomForestRegressor(n_estimators=150, max_depth=16)",
+  "dataset": "California Housing Prices (1990 US Census, 20,640 districts)"
+}
